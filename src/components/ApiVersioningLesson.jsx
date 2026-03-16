@@ -11,7 +11,7 @@ const ApiVersioningLesson = () => {
     const [response, setResponse] = useState(null);
     const [loading, setLoading] = useState(false);
     const [responseTime, setResponseTime] = useState(null);
-    const [fullUrl, setFullUrl] = useState(`http://localhost:3002/api/v1/ride-hailing/register`);
+    const [fullUrl, setFullUrl] = useState(`https://apilessons.vercel.app/api/v1/ride-hailing//register`);
 
 
     const endpoints = {
@@ -32,7 +32,7 @@ const ApiVersioningLesson = () => {
         if (defaultEp) {
             setRequestBody(JSON.stringify(defaultEp.body, null, 2));
         }
-        setFullUrl(`http://localhost:3002/api/${version}/ride-hailing/${endpoint}`);
+        setFullUrl(`https://apilessons.vercel.app/api/${version}/ride-hailing/${endpoint}`);
     }, [version, endpoint]);
 
     const handleSend = async () => {

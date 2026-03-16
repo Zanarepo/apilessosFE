@@ -8,6 +8,11 @@ const modules = [
     { id: 29, title: 'Module 29: Dev Collaboration', desc: 'Handling Tech Debt' },
     { id: 30, title: 'Module 30: API Testing & GitHub', desc: 'Validation & Delivery' },
     { id: 31, title: 'Module 31: API Versioning & Auth', desc: 'Breaking Changes & Security' },
+    { id: 34, title: 'Module 34: Product Discovery', desc: 'Finding the Right Problem' },
+    { id: 35, title: 'Module 35: Analytical Skills', desc: 'Data-Driven PM' },
+    { id: 36, title: 'Module 36: Product Strategy', desc: 'Prioritization & Roadmaps' },
+    { id: 37, title: 'Module 37: Product Execution', desc: 'From Idea to Live' },
+    { id: 38, title: 'Module 38: Stakeholder Management', desc: 'Leading through Influence' },
 ];
 
 

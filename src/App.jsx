@@ -10,6 +10,11 @@ import TechnicalDocsLesson from './components/TechnicalDocsLesson';
 import DevCollaborationLesson from './components/DevCollaborationLesson';
 import ApiGitHubLesson from './components/ApiGitHubLesson';
 import ApiVersioningLesson from './components/ApiVersioningLesson';
+import ProductDiscoveryLesson from './components/ProductDiscoveryLesson';
+import AnalyticalSkillsLesson from './components/AnalyticalSkillsLesson';
+import ProductStrategyLesson from './components/ProductStrategyLesson';
+import ProductExecutionLesson from './components/ProductExecutionLesson';
+import StakeholderCommunicationLesson from './components/StakeholderCommunicationLesson';
 
 import './App.css'
 
@@ -24,6 +29,11 @@ function App() {
     { id: 29, name: "Dev Collaboration", icon: "🤝" },
     { id: 30, name: "API Testing & GitHub", icon: "🔬" },
     { id: 31, name: "API Versioning & Auth", icon: "🚕" },
+    { id: 34, name: "Product Discovery", icon: "🔍" },
+    { id: 35, name: "Analytical Skills", icon: "📊" },
+    { id: 36, name: "Product Strategy", icon: "🗺️" },
+    { id: 37, name: "Product Execution", icon: "⚙️" },
+    { id: 38, name: "Stakeholder Communication", icon: "🤝" },
   ];
 
   const handleModuleSelect = (id) => {
@@ -42,9 +52,14 @@ function App() {
         {activeModule === 29 && <DevCollaborationLesson />}
         {activeModule === 30 && <ApiGitHubLesson />}
         {activeModule === 31 && <ApiVersioningLesson />}
+        {activeModule === 34 && <ProductDiscoveryLesson />}
+        {activeModule === 35 && <AnalyticalSkillsLesson />}
+        {activeModule === 36 && <ProductStrategyLesson />}
+        {activeModule === 37 && <ProductExecutionLesson />}
+        {activeModule === 38 && <StakeholderCommunicationLesson />}
 
         {/* Fallback for new/undefined modules */}
-        {activeModule < 26 || activeModule > 31 && (
+        {((activeModule < 26 || activeModule > 31) && (activeModule < 34 || activeModule > 38)) && (
           <div style={{ padding: '40px', textAlign: 'center' }}>
             <div style={{ fontSize: '3rem', marginBottom: '20px' }}>🚧</div>
             <h2>Module {activeModule}: Not Available</h2>
